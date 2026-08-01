@@ -1,0 +1,23 @@
+GenAI Fundamentals (Week 7)
+
+Generative AI can create text, code, images, etc. from prompts.
+
+Basic terms:
+- Prompt : instruction or question you give the model
+- LLM : Large Language Model (e.g. GPT-style models)
+- Token : small piece of text the model processes
+- Hallucination : model gives wrong info confidently
+
+Good prompt tips:
+1. Be clear about the task
+2. Give context (language, framework, constraints)
+3. Ask for step-by-step only when needed
+4. Verify important answers (especially code and facts)
+
+Responsible use:
+- Do not share secret keys or passwords in prompts
+- Check generated code before running
+- Follow company/college AI usage rules
+
+Sample prompt for this course:
+"Explain Spring Data JPA @ManyToMany with a short Java example for Student and Course."

@@ -1,0 +1,19 @@
+DevOps Fundamentals (Week 7)
+
+DevOps = Development + Operations working together.
+
+Main ideas:
+1. Continuous Integration (CI) - build and test on every commit
+2. Continuous Delivery/Deployment (CD) - release often and safely
+3. Automation - reduce manual steps
+4. Monitoring - know if the app is healthy after deploy
+
+Simple pipeline stages:
+- Checkout code
+- Install dependencies
+- Build
+- Run tests
+- Package (jar / docker image)
+- Deploy to server or cloud
+
+We already practised a sample CI workflow in Week-6_Git_CICD.

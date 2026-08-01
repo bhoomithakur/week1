@@ -1,0 +1,19 @@
+Docker Fundamentals (Week 7)
+
+Docker packages an app with its dependencies into a container.
+
+Important terms:
+- Image  : template (like a class)
+- Container : running instance of an image (like an object)
+- Dockerfile : instructions to build an image
+- Docker Hub : place to pull/push images
+
+Useful commands:
+docker --version
+docker build -t my-app .
+docker images
+docker run --rm my-app
+docker ps
+docker stop <container_id>
+
+See hello-docker/ for a small example.

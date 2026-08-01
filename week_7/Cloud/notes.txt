@@ -1,0 +1,23 @@
+Cloud Fundamentals (Week 7)
+
+Cloud computing = using servers and services over the internet
+instead of only using your local machine.
+
+Service models:
+1. IaaS - Infrastructure as a Service (VMs, storage, network)
+2. PaaS - Platform as a Service (runtime for apps, managed DB)
+3. SaaS - Software as a Service (Gmail, Office 365, etc.)
+
+Common cloud providers:
+- AWS
+- Microsoft Azure
+- Google Cloud (GCP)
+
+Typical student use cases:
+- Host a Spring Boot API
+- Store files in object storage
+- Run a Docker container in the cloud
+- Use managed database
+
+Deployment idea for our course apps:
+Build jar/docker image -> push to registry -> run on cloud VM or container service.

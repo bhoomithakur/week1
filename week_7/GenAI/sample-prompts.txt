@@ -1,0 +1,16 @@
+Sample GenAI prompts for practice
+
+1) Debugging
+I have this Java NullPointerException in a Spring Boot controller.
+Explain the likely cause and how to fix it in simple steps.
+
+2) Learning
+Explain Docker image vs container like I am a beginner.
+Use a short real-world analogy.
+
+3) Code help
+Write a simple Dockerfile for a Spring Boot jar named app.jar
+using eclipse-temurin:17-jre. Keep it student-level.
+
+4) Cloud basics
+Compare IaaS, PaaS and SaaS with one example each.
